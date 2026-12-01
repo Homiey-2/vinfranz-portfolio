@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#top" aria-label="VN home"><span class="brand-mark">VN</span></a>
+  <nav><a href="#work">Work</a><a href="#about">About</a><a class="nav-cta" href="#contact">Let's Talk <span aria-hidden="true">↗</span></a></nav>
+</header>
+
+<main id="top">
+  <div class="site-flow" aria-hidden="true"></div>
+  <section class="hero">
+    <div class="hero-backdrop" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <p class="badge"><span class="badge-star" aria-hidden="true">✦</span>Welcome</p>
+      <h1>Vinfranz</h1>
+      <p class="lead">I design and build smooth, thoughtful websites for <span>people and brands.</span></p>
+      <div class="actions">
+        <a class="btn hero-primary" href="#work">See my work <span class="btn-icon" aria-hidden="true">↗</span></a>
+        <a class="btn ghost hero-secondary" href="#contact">Get in touch <span class="btn-icon" aria-hidden="true">✉</span></a>
+      </div>
+      <div class="hero-highlights" aria-label="What I focus on">
+        <div><span class="highlight-icon" aria-hidden="true">◇</span><span>Creative<br>Designs</span></div>
+        <div><span class="highlight-icon" aria-hidden="true">↯</span><span>Fast<br>Performance</span></div>
+        <div><span class="highlight-icon" aria-hidden="true">♧</span><span>Client<br>Focused</span></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="art-grid" aria-hidden="true"></div>
+      <div class="art-orbit art-orbit-back" aria-hidden="true"></div>
+      <div class="art-glow" aria-hidden="true"></div>
+      <svg class="pixel-man" viewBox="0 0 180 240" shape-rendering="crispEdges" aria-hidden="true">
+        <g fill="#4c5540">
+          <rect x="38" y="95" width="12" height="66"></rect>
+          <rect x="42" y="164" width="94" height="8"></rect>
+          <rect x="50" y="172" width="8" height="43"></rect>
+          <rect x="122" y="172" width="8" height="43"></rect>
+        </g>
+        <g fill="#d9d4b8">
+          <rect x="70" y="30" width="40" height="40"></rect>
+          <rect x="60" y="40" width="10" height="20"></rect>
+          <rect x="110" y="40" width="10" height="20"></rect>
+        </g>
+        <g fill="#292b24">
+          <rect x="60" y="20" width="60" height="20"></rect>
+          <rect x="50" y="30" width="20" height="20"></rect>
+          <rect x="110" y="30" width="10" height="20"></rect>
+          <rect x="70" y="50" width="10" height="10"></rect>
+          <rect x="100" y="50" width="10" height="10"></rect>
+          <rect x="50" y="90" width="80" height="70"></rect>
+          <rect x="62" y="170" width="35" height="17"></rect>
+          <rect x="100" y="170" width="30" height="17"></rect>
+          <rect x="70" y="187" width="17" height="20"></rect>
+          <rect x="110" y="187" width="17" height="20"></rect>
+        </g>
+        <g fill="#a9bf73">
+          <rect x="60" y="100" width="60" height="48"></rect>
+          <rect x="80" y="80" width="20" height="10"></rect>
+          <rect x="60" y="207" width="30" height="10"></rect>
+          <rect x="103" y="207" width="30" height="10"></rect>
+        </g>
+        <rect x="58" y="103" width="66" height="51" fill="#d9d4b8"></rect>
+        <rect x="64" y="109" width="54" height="39" fill="#161a13"></rect>
+        <g fill="#a9bf73">
+          <rect x="70" y="116" width="26" height="4"></rect>
+          <rect x="70" y="126" width="39" height="4"></rect>
+          <rect x="70" y="136" width="20" height="4"></rect>
+        </g>
+        <rect x="50" y="154" width="82" height="7" fill="#d9d4b8"></rect>
+        <rect x="57" y="156" width="68" height="3" fill="#292b24"></rect>
+        <rect x="20" y="161" width="140" height="9" fill="#687253"></rect>
+        <rect x="25" y="170" width="8" height="44" fill="#292b24"></rect>
+        <rect x="148" y="170" width="8" height="44" fill="#292b24"></rect>
+        <g class="typing-arm">
+          <rect x="44" y="133" width="16" height="17" fill="#a9bf73"></rect>
+          <rect x="54" y="148" width="18" height="9" fill="#d9d4b8"></rect>
+          <rect x="116" y="133" width="16" height="17" fill="#a9bf73"></rect>
+          <rect x="110" y="148" width="18" height="9" fill="#d9d4b8"></rect>
+        </g>
+      </svg>
+      <div class="code-chip" aria-hidden="true">&lt;/&gt;</div>
+      <div class="art-spark" aria-hidden="true">✦</div>
+      <div class="art-plinth" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <div class="design-flow">
+  <section id="work" class="work">
+    <div class="head"><h2>Work and Design</h2><p>Drag, swipe or use the arrows. Click a project to see more.</p></div>
+    <div class="stage" id="stage"></div>
+    <div class="controls">
+      <button id="prev" aria-label="Previous project">&larr;</button>
+      <span id="counter">1 / 5</span>
+      <button id="next" aria-label="Next project">&rarr;</button>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="about-layout">
+      <div class="about-copy">
+        <h2><span>Clean ideas,</span><span>carefully</span><span class="about-title-accent">built.<span class="about-title-star" aria-hidden="true">✦</span></span></h2>
+        <p>Write a short paragraph about yourself here: where you’re based, what you make, and how you like to work with clients.</p>
+      </div>
+      <dl class="about-details">
+        <div>
+          <span class="about-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span>
+          <div><dt>Based in</dt><dd>Cagayan de Oro City</dd></div>
+        </div>
+        <div>
+          <span class="about-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg></span>
+          <div><dt>Services</dt><dd>Web design, development, 3D</dd></div>
+        </div>
+        <div>
+          <span class="about-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.5 6.5 17.5 9.5M4 20l5.5-5.5M7 4l3 3-3 3-3-3 3-3ZM17 3a4 4 0 0 0-4.7 5.8l-4.8 4.8 3 3 4.8-4.8A4 4 0 0 0 21 7l-2.5 2.5L16 7l2.5-2.5A4 4 0 0 0 17 3Z"></path></svg></span>
+          <div><dt>Tools</dt><dd>JavaScript, CSS, Figma</dd></div>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Have a project in mind?</h2>
+    <a class="mail" href="mailto:Samadaiki8@gmail.com">Samadaiki8@gmail.com</a>
+    <div class="social"><a href="https://discord.com/users/859415568082927676" target="_blank" rel="noopener noreferrer">Discord</a><a href="https://www.facebook.com/vin.daik.3" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/_vinxx.1?gwpx=MXEwdm41cG4xbWZ6YQ==" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+  </section>
+  </div>
+</main>
+<footer></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" hidden>
+  <div class="sheet">
+    <button class="close" id="close" aria-label="Close">&times;</button>
+    <div class="gallery" id="m-gallery"></div>
+    <div class="detail">
+      <p class="mmeta" id="m-meta"></p>
+      <h3 id="m-title"></h3>
+      <p id="m-desc"></p>
+      <div class="tags" id="m-tags"></div>
+      <div class="mbtns"><a class="btn" id="m-link" href="#" target="_blank" rel="noopener">Visit project</a>
+        <button class="btn ghost" id="m-prev">Previous</button><button class="btn ghost" id="m-next">Next</button></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
