@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 980" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="stageGlow" cx="52%" cy="59%" r="53%">
+      <stop offset="0" stop-color="#b9c68b" stop-opacity=".46"/>
+      <stop offset=".58" stop-color="#d9ddc3" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#f1efe8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topWave" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1b2a18"/>
+      <stop offset=".58" stop-color="#35432b"/>
+      <stop offset="1" stop-color="#68784b"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d7e5a0"/>
+      <stop offset=".45" stop-color="#8fbd45"/>
+      <stop offset="1" stop-color="#e6eccb"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#758260" stroke-opacity=".16" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="gridFade" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".95"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="gridMask">
+      <rect x="650" y="0" width="950" height="610" fill="url(#gridFade)"/>
+    </mask>
+    <filter id="orbitGlow" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="980" fill="#f1efe8"/>
+  <rect width="1600" height="980" fill="url(#stageGlow)"/>
+  <rect width="1600" height="980" fill="url(#grid)" mask="url(#gridMask)"/>
+
+  <path d="M0 0H620C551 91 492 155 381 164C261 174 158 130 0 230Z" fill="#d8ddc1" opacity=".8"/>
+  <path d="M0 0H505C449 82 388 136 291 145C190 154 94 124 0 183Z" fill="#849064" opacity=".72"/>
+  <path d="M0 0H365C324 60 286 100 207 112C132 124 63 102 0 142Z" fill="url(#topWave)"/>
+  <path d="M0 0H560C500 78 435 127 342 139C230 153 126 116 0 195" fill="none" stroke="#f4f2e7" stroke-opacity=".84" stroke-width="8"/>
+  <path d="M0 68C119 38 250 95 353 89C459 82 524 20 605 0" fill="none" stroke="#e9ebd9" stroke-opacity=".9" stroke-width="3"/>
+
+  <path d="M385 551C430 405 677 335 916 263C1164 188 1391 183 1465 276C1543 375 1324 445 1098 508C844 578 565 686 435 636C381 615 366 584 385 551Z" fill="none" stroke="url(#orbit)" stroke-width="5" filter="url(#orbitGlow)"/>
+  <path d="M382 588C463 469 690 405 921 338C1156 269 1388 245 1495 323C1552 365 1511 420 1453 456" fill="none" stroke="#fffef4" stroke-opacity=".84" stroke-width="3"/>
+  <path d="M415 643C535 699 758 614 973 555C1185 496 1388 441 1503 470" fill="none" stroke="#dce8b3" stroke-opacity=".62" stroke-width="2"/>
+
+  <g fill="#a8bd70" opacity=".76">
+    <path d="M131 250h22v22h-22zM153 272h28v28h-28zM180 306h22v22h-22z"/>
+    <path d="M1461 98h24v24h-24zM1485 122h31v31h-31z"/>
+  </g>
+  <g fill="#a3bf55">
+    <path d="M154 420l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/>
+    <path d="M1490 384l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/>
+  </g>
+</svg>
